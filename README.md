@@ -1,6 +1,7 @@
 # Playwright POM Framework
 
-![Build](https://img.shields.io/badge/build-placeholder-lightgrey)
+[![tests](https://github.com/aditya4731/playwright-pom-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/aditya4731/playwright-pom-framework/actions) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Playwright](https://img.shields.io/badge/playwright-pytest-green)
 
